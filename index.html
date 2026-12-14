@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnzCoffee — Small-batch coffee roasters, Kuala Lumpur</title>
+  <meta name="description" content="OnzCoffee roasts single-origin beans in small batches every Tuesday and pours them slowly, in our Kuala Lumpur café and at your door.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-highland.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23B87A45'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#top" class="is-active">Home</a>
+        <a href="#about">About</a>
+        <a href="#coffee">Our Coffee</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#top" class="logo" aria-label="OnzCoffee home">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__word">OnzCoffee</span>
+      </a>
+      <div class="nav__actions">
+        <a href="#menu" class="nav__bag">Bag (0)</a>
+        <a href="#menu" class="btn btn--primary">Order Now <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mmenu" id="mobile-menu" hidden data-menu>
+    <div class="mmenu__top">
+      <a href="#top" class="logo logo--light" data-menu-close>
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__word">OnzCoffee</span>
+      </a>
+      <button class="mmenu__close" aria-label="Close menu" data-menu-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mmenu__links" aria-label="Mobile">
+      <a href="#top" data-menu-close><small>01</small><em>Home</em></a>
+      <a href="#about" data-menu-close><small>02</small>About</a>
+      <a href="#coffee" data-menu-close><small>03</small>Our Coffee</a>
+      <a href="#story" data-menu-close><small>04</small>Our Story</a>
+      <a href="#contact" data-menu-close><small>05</small>Contact</a>
+    </nav>
+    <a href="#menu" class="btn btn--caramel" data-menu-close>Order Now <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    <p class="mmenu__social">Instagram · TikTok · Facebook</p>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__card" data-hero-card>
+        <div class="hero__media" data-hero-media>
+          <img src="assets/img/hero-highland.jpg" alt="A cup of coffee on a mossy rock with espresso splashing out and beans flying, above misty highland hills at sunrise" width="1536" height="864" fetchpriority="high">
+        </div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-hero-fade>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="12" rx="7" ry="9.5" transform="rotate(35 12 12)" stroke="currentColor" stroke-width="1.6"/><path d="M8.2 18.6c3.4-2.2 1.4-6.4 4.2-9.6 1-1.1 2.2-1.6 3.4-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Since 2016 — Kuala Lumpur
+          </p>
+          <h1 class="hero__title" data-hero-title>
+            <span class="line"><span>Slow coffee,</span></span>
+            <span class="line"><span><em>boldly</em> poured.</span></span>
+          </h1>
+          <p class="hero__lede" data-hero-fade>Single-origin beans from farms we know by name, roasted in small batches every Tuesday and poured without rush.</p>
+          <div class="hero__ctas" data-hero-fade>
+            <a href="#menu" class="btn btn--caramel">Order Now <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a href="#coffee" class="btn btn--cream">Explore our coffee</a>
+          </div>
+        </div>
+
+        <a href="#coffee" class="hero__callout" data-hero-pop data-float>
+          <img src="assets/img/slide-cold-brew.jpg" alt="" width="1024" height="1280">
+          <span class="hero__callout-text"><small>This week's roast</small><strong>Highland Reserve</strong><span>Sabah · cacao, brown sugar</span></span>
+        </a>
+
+        <dl class="hero__stats" data-hero-fade>
+          <div><dt>12</dt><dd>Single origins</dd></div>
+          <div><dt>48h</dt><dd>Roast to cup</dd></div>
+          <div><dt>100%</dt><dd>Traceable farms</dd></div>
+        </dl>
+
+        <a href="#coffee" class="hero__scroll" data-hero-fade aria-label="Scroll to our coffee">Scroll <i aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <!-- PRODUCT SLIDER -->
+    <section class="slider" id="coffee" aria-roledescription="carousel" aria-label="Signature pours" data-slider>
+      <div class="slider__head">
+        <div>
+          <p class="eyebrow" data-split="chars">Signature pours</p>
+          <h2 class="display-m slider__title" data-split="lines">House favourites,<br><em>in motion.</em></h2>
+        </div>
+        <div class="slider__meta">
+          <p class="slider__counter"><span data-counter>01</span><span class="slider__total"> / 04</span></p>
+          <p class="slider__hint">Drag, swipe or use the arrows</p>
+        </div>
+      </div>
+
+      <div class="slider__stage" data-cursor="Drag" data-stage tabindex="0" aria-label="Signature drinks. Use the left and right arrow keys to browse.">
+        <p class="slider__ghost" aria-hidden="true" data-ghost>OAT LATTE</p>
+        <div class="slider__track" data-track>
+          <figure class="slide" data-slide aria-roledescription="slide" aria-label="1 of 4"><img src="assets/img/slide-iced-oat-latte.jpg" alt="Iced oat latte in a tall glass" width="1024" height="1280" draggable="false"></figure>
+          <figure class="slide" data-slide aria-roledescription="slide" aria-label="2 of 4"><img src="assets/img/slide-espresso-tonic.jpg" alt="Espresso tonic with ice and an orange twist" width="1024" height="1280" draggable="false"></figure>
+          <figure class="slide" data-slide aria-roledescription="slide" aria-label="3 of 4"><img src="assets/img/slide-cold-brew.jpg" alt="Cold brew bottle beside a glass over a clear ice cube" width="1024" height="1280" draggable="false"></figure>
+          <figure class="slide" data-slide aria-roledescription="slide" aria-label="4 of 4"><img src="assets/img/slide-caramel-cortado.jpg" alt="Caramel cortado in a small glass" width="1024" height="1280" draggable="false"></figure>
+        </div>
+        <div class="slider__floor" aria-hidden="true"></div>
+      </div>
+
+      <div class="slider__info" aria-live="polite">
+        <div class="slider__text" data-info>
+          <p class="eyebrow" data-cat>01 — Iced · Signature</p>
+          <h3 class="slider__name" data-name>Iced Oat Latte</h3>
+          <p class="slider__desc" data-desc>Double espresso swirled through chilled oat milk. Creamy, nutty and endlessly refreshing.</p>
+          <div class="slider__buy">
+            <span class="slider__price" data-price>RM 14</span>
+            <a href="#menu" class="btn btn--caramel">Add to order <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider__controls">
+        <button class="round round--light" data-prev aria-label="Previous drink">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg>
+        </button>
+        <div class="slider__dots" role="group" aria-label="Choose a drink" data-dots></div>
+        <button class="round round--filled" data-next aria-label="Next drink">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <p class="eyebrow" data-split="chars">(02) — Our story</p>
+        <h2 class="display-m about__statement" data-split="scrub">We roast for <em>the cup in front of you</em>, not for the shelf. Small batches, named farms, nothing rushed.</h2>
+        <div class="about__grid">
+          <div class="about__visual">
+            <figure class="about__main" data-reveal-img>
+              <img src="assets/img/about-pourover.jpg" alt="A barista doing a slow pour-over with a gooseneck kettle" width="960" height="1280" loading="lazy" data-parallax="-5">
+            </figure>
+            <figure class="about__beans" data-reveal-img>
+              <img src="assets/img/about-beans.jpg" alt="Hands holding freshly roasted coffee beans over a burlap sack" width="1024" height="1024" loading="lazy">
+            </figure>
+            <p class="caption">Pour-over bar, weekday mornings</p>
+          </div>
+          <div class="about__text">
+            <p class="lede" data-split="fade-lines">OnzCoffee began as a six-seat espresso bar in 2016. Today we roast every Tuesday for our café and a few thousand home brewers, and our philosophy hasn't changed.</p>
+            <ol class="principles">
+              <li data-reveal><span class="num">01</span><div><h3>Direct trade</h3><p>We buy from twelve farms across Ethiopia, Colombia, Sumatra and Sabah, paying well above fair-trade prices.</p></div></li>
+              <li data-reveal><span class="num">02</span><div><h3>Roasted in small batches</h3><p>Twelve-kilo roasts, profiled for each origin, so every bean is developed the way its farmer intended.</p></div></li>
+              <li data-reveal><span class="num">03</span><div><h3>Brewed with care</h3><p>Dialled in each morning, weighed every shot. Consistency is the quiet kind of hospitality.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <div class="menu__head">
+          <div>
+            <p class="eyebrow" data-split="chars">(03) — Signature menu</p>
+            <h2 class="display-l" data-split="lines">Poured <em>today</em></h2>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Menu categories" data-tabs>
+            <button role="tab" aria-selected="true" data-filter="all">All</button>
+            <button role="tab" aria-selected="false" data-filter="espresso">Espresso</button>
+            <button role="tab" aria-selected="false" data-filter="filter">Filter</button>
+            <button role="tab" aria-selected="false" data-filter="cold">Cold</button>
+            <button role="tab" aria-selected="false" data-filter="bakes">Bakes</button>
+          </div>
+        </div>
+        <div class="menu__grid">
+          <div class="menu__visual">
+            <figure class="menu__main" data-reveal-img>
+              <img src="assets/img/menu-cappuccino-croissant.jpg" alt="Cappuccino with heart latte art next to a butter croissant" width="1024" height="1280" loading="lazy" data-parallax="-4">
+              <span class="pill">Morning pairing · Cappuccino + Croissant · RM 17</span>
+            </figure>
+            <figure class="menu__mocha" data-reveal-img>
+              <img src="assets/img/menu-mocha.jpg" alt="Mocha in a brown ceramic cup with chocolate shards" width="1024" height="1280" loading="lazy">
+            </figure>
+          </div>
+          <div>
+            <ul class="menu__list" data-menu-list>
+              <li data-reveal data-cat="espresso"><div class="row__top"><h3>Flat White</h3><span class="tag">Espresso</span><span class="price">RM 11</span></div><p>Double ristretto, silky textured milk. Our most-ordered cup.</p></li>
+              <li data-reveal data-cat="espresso"><div class="row__top"><h3>Caramel Cortado</h3><span class="tag">Espresso</span><span class="price">RM 12</span></div><p>Equal parts espresso and steamed milk, house salted caramel.</p></li>
+              <li data-reveal data-cat="espresso"><div class="row__top"><h3>House Mocha</h3><span class="tag">Espresso</span><span class="price">RM 14</span></div><p>70% Sabah cacao melted into espresso, cocoa dusting.</p></li>
+              <li data-reveal data-cat="filter"><div class="row__top"><h3>Pour-over of the Week</h3><span class="tag">Filter</span><span class="price">RM 16</span></div><p>Ethiopia Guji, washed. Peach, jasmine, black tea.</p></li>
+              <li data-reveal data-cat="cold"><div class="row__top"><h3>Cold Brew Reserve</h3><span class="tag">Cold</span><span class="price">RM 13</span></div><p>Steeped 18 hours. Served over a single clear cube.</p></li>
+              <li data-reveal data-cat="bakes"><div class="row__top"><h3>Butter Croissant</h3><span class="tag">Bakes</span><span class="price">RM 8</span></div><p>Laminated for three days, baked fresh every morning.</p></li>
+            </ul>
+            <a href="#contact" class="btn btn--outline menu__more">View the full menu <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="exp" id="story">
+      <div class="wrap exp__grid">
+        <div class="exp__visual">
+          <figure class="exp__main" data-reveal-img>
+            <img src="assets/img/roaster.jpg" alt="Freshly roasted beans pouring from a drum roaster into the cooling tray" width="960" height="1280" loading="lazy" data-parallax="-6">
+          </figure>
+          <figure class="exp__espresso" data-reveal-img>
+            <img src="assets/img/espresso-pour.jpg" alt="" width="1024" height="1024" loading="lazy">
+          </figure>
+          <p class="caption caption--light">Roastery, every Tuesday at 7am</p>
+        </div>
+        <div class="exp__text">
+          <p class="eyebrow" data-split="chars">(04) — The ritual</p>
+          <h2 class="display-l" data-split="lines">From farm<br>to cup, <em>slowly.</em></h2>
+          <p class="lede lede--light" data-split="fade-lines">Every cup of OnzCoffee travels the same unhurried path. Four steps, no shortcuts, and the people who care about each one.</p>
+          <ol class="steps">
+            <li data-reveal><span>01</span><h3>Source</h3><p>We visit our partner farms, cup every lot and buy the ones that move us.</p></li>
+            <li data-reveal><span>02</span><h3>Roast</h3><p>Twelve-kilo batches on a drum roaster, profiled for each origin.</p></li>
+            <li data-reveal><span>03</span><h3>Rest</h3><p>Beans rest five to seven days so the flavour opens fully before brewing.</p></li>
+            <li data-reveal><span>04</span><h3>Pour</h3><p>Dialled in every morning, weighed to the gram, served without rush.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Single origin ✦ Small batch ✦ Roasted every Tuesday ✦ Brewed slow ✦&nbsp;</span>
+        <span>Single origin ✦ Small batch ✦ Roasted every Tuesday ✦ Brewed slow ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta" id="visit">
+      <img class="cta__bg" src="assets/img/experience-interior.jpg" alt="" width="1536" height="864" loading="lazy" data-parallax="8">
+      <div class="cta__inner">
+        <div class="cta__content">
+          <p class="eyebrow" data-split="chars">Visit the bar</p>
+          <h2 class="display-xl" data-split="lines">Come for the coffee.<br>Stay for the <em>slow.</em></h2>
+          <p class="lede lede--light" data-split="fade-lines">Pull up a stool at the bar, order a pour-over and let the morning take its time. Or have our beans delivered, roasted this week.</p>
+          <div class="hero__ctas" data-reveal>
+            <a href="#menu" class="btn btn--caramel">Order your favourite <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a href="#contact" class="btn btn--outline-light">Get directions</a>
+          </div>
+        </div>
+        <aside class="hours" data-reveal aria-label="Opening hours">
+          <p class="eyebrow">Flagship café</p>
+          <p class="hours__city">Kuala Lumpur</p>
+          <dl>
+            <div><dt>Mon – Fri</dt><dd>7:30 – 18:00</dd></div>
+            <div><dt>Sat – Sun</dt><dd>8:00 – 19:00</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand" data-reveal>
+          <a href="#top" class="logo logo--light" aria-label="OnzCoffee home">
+            <span class="logo__mark" aria-hidden="true"></span>
+            <span class="logo__word">OnzCoffee</span>
+            <span class="logo__desc">Small-batch<br>roasters</span>
+          </a>
+          <p>Small-batch coffee, roasted every Tuesday in Kuala Lumpur and poured without rush.</p>
+        </div>
+        <div class="footer__cols">
+          <div data-reveal><h4>Explore</h4><a href="#top">Home</a><a href="#about">About</a><a href="#coffee">Our Coffee</a><a href="#story">Our Story</a><a href="#contact">Contact</a></div>
+          <div data-reveal><h4>Visit</h4><span>Flagship café, KL</span><span>Mon – Fri 7:30 – 18:00</span><span>Sat – Sun 8:00 – 19:00</span></div>
+          <div data-reveal><h4>Contact</h4><a href="mailto:hello@onzcoffee.com">hello@onzcoffee.com</a><a href="#contact">Wholesale enquiries</a><a href="#contact">Careers</a></div>
+          <div data-reveal><h4>Follow</h4><a href="#contact">Instagram</a><a href="#contact">TikTok</a><a href="#contact">Facebook</a></div>
+        </div>
+      </div>
+      <p class="footer__giant" aria-hidden="true" data-split="giant">OnzCoffee</p>
+      <div class="footer__bottom">
+        <p>© 2026 OnzCoffee Roasters. All rights reserved.</p>
+        <p><a href="#contact">Privacy</a> · <a href="#contact">Terms</a> · <a href="#top">Back to top ↑</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

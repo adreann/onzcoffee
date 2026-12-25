@@ -423,7 +423,10 @@
     const nameEl = document.querySelector('[data-name]');
     let nameSplit = null;
     slider.addEventListener('slidechange', () => {
+      // revert() puts back the text it first split, so keep the new name and write it again
+      const name = nameEl.textContent;
       if (nameSplit) nameSplit.revert();
+      nameEl.textContent = name;
       nameSplit = SplitText.create(nameEl, { type: 'chars', mask: 'chars' });
       gsap.from(nameSplit.chars, { yPercent: 110, duration: .7, stagger: .018, ease: 'expo.out' });
     });
